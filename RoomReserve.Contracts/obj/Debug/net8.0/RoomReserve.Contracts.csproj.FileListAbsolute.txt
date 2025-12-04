@@ -1,0 +1,12 @@
+/Users/omarraafat/Desktop/RoomReserv/RoomReserve.Contracts/bin/Debug/net8.0/RoomReserve.Contracts.deps.json
+/Users/omarraafat/Desktop/RoomReserv/RoomReserve.Contracts/bin/Debug/net8.0/RoomReserve.Contracts.dll
+/Users/omarraafat/Desktop/RoomReserv/RoomReserve.Contracts/bin/Debug/net8.0/RoomReserve.Contracts.pdb
+/Users/omarraafat/Desktop/RoomReserv/RoomReserve.Contracts/obj/Debug/net8.0/RoomReserve.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+/Users/omarraafat/Desktop/RoomReserv/RoomReserve.Contracts/obj/Debug/net8.0/RoomReserve.Contracts.AssemblyInfoInputs.cache
+/Users/omarraafat/Desktop/RoomReserv/RoomReserve.Contracts/obj/Debug/net8.0/RoomReserve.Contracts.AssemblyInfo.cs
+/Users/omarraafat/Desktop/RoomReserv/RoomReserve.Contracts/obj/Debug/net8.0/RoomReserve.Contracts.csproj.CoreCompileInputs.cache
+/Users/omarraafat/Desktop/RoomReserv/RoomReserve.Contracts/obj/Debug/net8.0/RoomReserve.Contracts.dll
+/Users/omarraafat/Desktop/RoomReserv/RoomReserve.Contracts/obj/Debug/net8.0/refint/RoomReserve.Contracts.dll
+/Users/omarraafat/Desktop/RoomReserv/RoomReserve.Contracts/obj/Debug/net8.0/RoomReserve.Contracts.pdb
+/Users/omarraafat/Desktop/RoomReserv/RoomReserve.Contracts/obj/Debug/net8.0/ref/RoomReserve.Contracts.dll
+/Users/omarraafat/Desktop/RoomReserv/RoomReserve.Contracts/obj/Debug/net8.0/RoomReserve.Contracts.csproj.AssemblyReference.cache
